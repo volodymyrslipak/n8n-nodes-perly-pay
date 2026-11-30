@@ -30,13 +30,11 @@
 		"url": "https://github.com/volodymyrslipak/n8n-nodes-perly-pay/issues"
 	},
 	"scripts": {
-		"build": "n8n-node build",
-		"build:watch": "tsc --watch",
-		"dev": "n8n-node dev",
-		"lint": "n8n-node lint",
-		"lint:fix": "n8n-node lint --fix",
-		"release": "n8n-node release",
-		"prepublishOnly": "n8n-node prerelease"
+		"build": "node scripts/n8n.mjs build",
+		"lint": "node scripts/n8n.mjs lint",
+		"lint:fix": "node scripts/n8n.mjs lint --fix",
+		"release": "node scripts/n8n.mjs release",
+		"prepublishOnly": "node scripts/n8n.mjs prerelease"
 	},
 	"files": [
 		"dist"
@@ -53,7 +51,6 @@
 		]
 	},
 	"devDependencies": {
-		"@n8n/node-cli": "0.58.9",
 		"eslint": "9.39.5",
 		"prettier": "3.10.1",
 		"release-it": "21.1.3",
